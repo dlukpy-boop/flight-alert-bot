@@ -1,0 +1,25 @@
+# Secrets — never commit these
+.env
+*.env
+serviceAccount.json
+firebase-credentials.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Node / dashboard
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.env
+
+# macOS
+.DS_Store

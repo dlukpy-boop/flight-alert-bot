@@ -1,0 +1,6 @@
+python-telegram-bot==21.6
+firebase-admin==6.5.0
+serpapi==0.1.5
+aiohttp==3.10.5
+APScheduler==3.10.4
+python-dotenv==1.0.1
